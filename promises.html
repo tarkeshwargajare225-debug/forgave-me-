@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Promises to You ❤️</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Dancing+Script:wght@700&display=swap');
+
+        body {
+            font-family: 'Nunito', sans-serif;
+            background: linear-gradient(135deg, #fff0f5 0%, #ffe4e1 100%);
+            margin: 0;
+            padding: 20px;
+            color: #5d4037;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            text-align: center;
+            color: #d81b60;
+            font-size: 3.5em;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .promise-card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            display: flex;
+            align-items: center;
+            transition: transform 0.3s ease;
+            cursor: default;
+        }
+
+        .promise-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 25px rgba(216, 27, 96, 0.15);
+        }
+
+        .icon {
+            font-size: 2em;
+            margin-right: 20px;
+            color: #ec407a;
+        }
+
+        .text {
+            font-size: 1.2em;
+            line-height: 1.5;
+        }
+
+        .back-btn {
+            display: block;
+            width: fit-content;
+            margin: 30px auto;
+            padding: 12px 30px;
+            background: #d81b60;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+            box-shadow: 0 4px 10px rgba(216, 27, 96, 0.3);
+        }
+
+        .back-btn:hover {
+            background: #ad1457;
+            transform: translateY(-2px);
+        }
+
+        /* Mobile Optimization */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2.5em;
+            }
+
+            .promise-card {
+                flex-direction: column;
+                text-align: center;
+                padding: 20px;
+            }
+
+            .icon {
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+
+            .container {
+                padding: 0 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>My Promises 🤞</h1>
+
+        <div class="promise-card">
+            <div class="icon">👂</div>
+            <div class="text">I promise to listen to you more, not just to reply, but to understand.</div>
+        </div>
+
+        <div class="promise-card">
+            <div class="icon">🕰️</div>
+            <div class="text">I promise to make more time for us, no matter how busy I get.</div>
+        </div>
+
+        <div class="promise-card">
+            <div class="icon">🦋</div>
+            <div class="text">I promise to be patient and kind, even when things are tough.</div>
+        </div>
+
+        <div class="promise-card">
+            <div class="icon">🔒</div>
+            <div class="text">I promise to always be honest with you and never hide anything.</div>
+        </div>
+
+        <div class="promise-card">
+            <div class="icon">❤️</div>
+            <div class="text">I promise to love you, cherish you, and never take you for granted.</div>
+        </div>
+
+        <a href="index.html" class="back-btn">Back to Home</a>
+    </div>
+</body>
+
+</html>

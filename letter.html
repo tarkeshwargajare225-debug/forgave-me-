@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Letter for You 💌</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&display=swap');
+
+        body {
+            background: #2c3e50;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            font-family: 'Caveat', cursive;
+        }
+
+        .letter {
+            background: #fff;
+            width: 100%;
+            max-width: 600px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            position: relative;
+            transform: rotate(-1deg);
+        }
+
+        .letter::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 30px;
+            background: repeating-linear-gradient(-45deg,
+                    #ff7675,
+                    #ff7675 10px,
+                    #fff 10px,
+                    #fff 20px,
+                    #74b9ff 20px,
+                    #74b9ff 30px,
+                    #fff 30px,
+                    #fff 40px);
+        }
+
+        h1 {
+            color: #2d3436;
+            margin-top: 20px;
+            font-size: 2.5em;
+        }
+
+        p {
+            font-size: 1.5em;
+            line-height: 1.6;
+            color: #2d3436;
+        }
+
+        .highlight {
+            color: #d63031;
+            font-weight: bold;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            color: #2c3e50;
+            text-decoration: none;
+            border: 2px solid #2c3e50;
+            border-radius: 5px;
+            font-size: 1.2em;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #2c3e50;
+            color: white;
+        }
+
+        /* Mobile Optimization */
+        @media (max-width: 600px) {
+            .letter {
+                padding: 20px;
+                transform: none;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            p {
+                font-size: 1.2rem;
+            }
+
+            body {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="letter">
+        <h1>My Dearest Shravani,</h1>
+        <p>
+            I’m writing this because sometimes words said out loud just disappear into the air, but I want these words
+            to stay.
+        </p>
+        <p>
+            I know I hurt you, and for that, I am <span class="highlight">endlessly sorry</span>. It was never my
+            intention to cause you pain. You are the person who brings the most joy into my life, and being the cause of
+            your upset breaks my heart.
+        </p>
+        <p>
+            I miss you. I miss us. I miss the way we talk, the way we laugh, and just... everything about you.
+        </p>
+        <p>
+            Please give me a chance to make it right.
+        </p>
+        <p>
+            Yours always,<br>
+            <span class="highlight">TARKESHWAR</span>
+        </p>
+
+        <a href="index.html" class="back-btn">⬅️ Back</a>
+    </div>
+</body>
+
+</html>
